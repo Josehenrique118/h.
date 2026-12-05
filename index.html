@@ -1,12 +1,4 @@
-Aqui está o código completo corrigido e limpo. Principais ajustes feitos:
 
-* **Bugs corrigidos:** botão **"voltar ao topo ↑"** e logo agora sobem para o topo mesmo quando você já está na `#home`; contador dos projetos usa `decimal-leading-zero` (evita `"010"` no futuro); formulário de contato agora valida campos obrigatórios antes de abrir o `mailto:`.
-* **Modo claro & contraste:** texto de `.ver`, `.btn:hover` e `::selection` agora permanece claro (`#f1eec0`) sobre o vermelho (`#ea4530`) nos dois temas; cores dos thumbs usam classes dedicadas (`.thumb--emerald`, `.thumb--red`, `.thumb--blue`, `.thumb--ink`, `.thumb--dark`) em vez de `:nth-of-type` frágil; `meta[name="theme-color"]` atualiza dinamicamente.
-* **CSS limpo:** removido todo o bloco legado duplicado e classes sem uso (`.lang`, `.swim`, `.fish`, `.tail`, `.bub`).
-* **Mobile & Layout:** aba `studio` visível no menu mobile; removida a duplicação de `safe-area-inset-top` no `:root`; `scroll-padding-top` ajustado para a altura do header fixo; imagem do *Etherion* com `object-fit: contain` para não cortar as laterais do elmo.
-* **UX, i18n & Acessibilidade:** loader exibido apenas uma vez por sessão (`sessionStorage`); cursor `.dot` com `mix-blend-mode: difference` para não tampar textos; favicon SVG inline (`H.`); tags Open Graph; tradução dinâmica aplicada também ao `title`, `alt` da imagem, `aria-label` do botão de tema, `.skip` link e placeholders do formulário.
-
-```html
 <!DOCTYPE html>
 <html lang="pt">
 <head>
